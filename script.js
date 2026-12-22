@@ -14923,7 +14923,895 @@
       { char: ' ', url: 'h' },
       { char: ' ', url: 'h' },
       ],
-      russian: `ос<span class="stress">а</span>док`,
+      russian: `ос<span class="stress">а</span>док <span class="esp">sedimento; un mal sabor de boca (luego de una situación, conversación, etc.)</span><br>
+      <span class="star">☆</span> Остался неприятный осадок (от разговора). <span class="esp"> Dejó un mal sabor de boca (después de la conversación).</span>`,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">memorial</span> ☜ <span class="esp">conmemorativo; monumento</span><br>
+      = more commonly used to honor someone's death, or an event that honors death.<br>
+      <span class="skull">☠︎︎</span> <span class="example">We held a memorial for people killed in the war.</span> <span class="esp">Celebramos un acto conmemorativo por las personas muertas en la guerra.</span> <span class="skull">☠︎︎</span> <span class="example">A memorial will be erected to commemorate the victims.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">commemorative</span> /kəˈmɛmərətɪv/ ☜ <span class="esp">conmemorativo</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">We held a party to commemorate their wedding anniversary.</span> <span class="skull">☠︎︎</span> <span class="example">Commemorative plates.</span> <span class="skull">☠︎︎</span> <span class="example">The plaque is commemorative of the men and women who dedicated their lives to the country.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">eat off</span> ☜ <span class="esp">comer de (una superficie)</span><br>
+      = remove something off of something else by eating it.<br>
+      <span class="skull">☠︎︎</span> <span class="example">Never eat off a knife.</span> <span class="skull">☠︎︎</span> <span class="example">The monkey ate off the tourist's plate.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">stork</span> ☜ <span class="esp">cigüeña</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">What's behind the myth that storks deliver babies?</span>`,
+      englishImages: [
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ringed_white_stork.jpg/960px-Ringed_white_stork.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail',
+      ],
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">spinning top</span> ☜ <span class="esp">trompo</span><br>`,
+      englishImages: [
+      'https://img.magnific.com/free-photo/colorful-trompo-brown-surface_181624-53506.jpg?semt=ais_hybrid&w=740&q=80',
+      ],
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">bumper sticker</span> ☜ <span class="esp">calcomanía</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">There's a bumper sticker. I knew it was only a matter of time. Billboards I could live with. Posters I could even live with. But a bumper sticker. It's... it's like <u>glued on</u> forever.</span>`,
+      englishImages: [
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNY40Ywev4d6oqdbRydG-7cjTKi3W6N9sy-HLXKI8dgT6MIjBv9ztJHA&s=10',
+      ],
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">yell into</span> ☜ <span class="esp">gritar</span><br>
+      = to shout or cry out loudly toward an enclosed space, opening, or device.<br>
+      <span class="skull">☠︎︎</span> <span class="example">She yelled into the cave to see if there was an echo /ˈɛkoʊ/.</span> <span class="skull">☠︎︎</span> <span class="example">He yelled into the phone because the connection was bad.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">scream/shout into the void <span class="or">or</span> <span class="title">waste breath</span> </span> ☜ <span class="esp">gastar saliva; perder tiempo</span><br>
+      NOTE: "wasting breath" refers more to when something is said without an impact or response.<br>
+      <span class="skull">☠︎︎</span> <span class="example">I've been trying to raise awareness about climate change, but it feels like I'm just shouting into the void.</span> <span class="skull">☠︎︎</span> <span class="example">Writing here feels like screaming into the void. No one's gonna read it.</span> <span class="skull">☠︎︎</span> <span class="example">Or am I just wasting breath?</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">thrown around (a lot)</span> ☜ <span class="esp">usarse mucho</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">When do we use "locked in"? I hear it thrown around a lot.</span> <span class="skull">☠︎︎</span> <span class="example">Yeah "of all time" gets thrown around a lot but this genuinely is one of the worst calls. A red card was the only way he could have fucked up more.</span> <span class="skull">☠︎︎</span> <span class="example">That words gets thrown around a lot.</span> <span class="skull">☠︎︎</span> <span class="example">He just <u>throws that word around a lot</u>, doesn't he?</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">lay low</span> ☜ <span class="esp">mantener un perfil bajo, pasar desapercibido, evitar ser visto</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">Well, remember how I told you it would be better for you to lay low, don't <u>call attention to yourself</u>? Right?</span> <span class="skull">☠︎︎</span> <span class="example">My wife is furious with me. I'm laying low and staying out of the house for a while.</span> <span class="skull">☠︎︎</span> <span class="example">After embarrassing himself at the party, he has been laying low and hoping people will forget about what he did.</span> <span class="skull">☠︎︎</span> <span class="example">The boss is in a bad mood. We'd better lay low today.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">take attendance</span> <span class="or">or</span> <span class="title">take/do a roll call</span> <span class="or">or</span> <span class="title">call the roll <span class="usage">(less common)</span> </span> ☜ <span class="esp">llamar a lista</span><br>
+      NOTE: in British English, they would "to take the register" or "to register".<br>
+      <span class="skull">☠︎︎</span> <span class="example">During this morning's roll call, only 9 of 14 were present.</span> <span class="skull">☠︎︎</span> <span class="example">Let's take roll before we start class.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">run-in</span> <span class="usage">(informal/neutral)</span> ☜ <span class="esp">altercado, roce, encontronazo; recta final (UK, of a competition)</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">He had a run-in with the traffic police on his way to work.</span> <span class="skull">☠︎︎</span> <span class="example">I had a run-in with the boss yesterday.</span> <span class="skull">☠︎︎</span> <span class="example">The team has a difficult run-in to the championship.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `casket vs. coffin<br>
+      The main difference between a casket and a coffin comes down to shape and regional use: a casket is rectangular with a hinged (often split) lid, while a coffin tapers narrower at the head and feet (usually six- or eight-sided) to match the human body.`,
+      englishImages: [
+      'https://www.havencasket.com/wp-content/uploads/2026/04/Casket-vs-Coffin.webp',
+      ],
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">wake</span> ☜ <span class="esp">velatorio, velorio</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">They are having a wake for their grandfather at the funeral home.</span>`,
+      englishImages: [
+      'h',
+      'h'
+      ],
+      englishLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">have a say in something</span> ☜ <span class="esp">tener voz y voto</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">The employees had little say in the restructuring of the company.</span> <span class="skull">☠︎︎</span> <span class="example">Let's all have a say in where we eat tonight.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">slip out</span> ☜ <span class="esp">retirarse/escapar discretamente; escapársele a uno algo (por accidente)</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">She slipped out of the meeting to take a call.</span> <span class="skull">☠︎︎</span> <span class="example">She slipped out about the surprise birthday party for my sister.</span> <span class="skull">☠︎︎</span> <span class="example">I didn't mean to tell anyone you were getting married - it just slipped out.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `And you have been <u>hurting inside</u> ever since, right? It's hurt. It stung. OK?`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">molt</span> <span class="usage">(technical)</span> <span class="or">or</span> <span class="title">shed</span> <span class="usage">(common)</span> ☜ <span class="esp">mudar de piel/plumaje</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">Crabs molt their shells.</span> <span class="esp">Los cangrejos mudan de caparazón.</span> <span class="skull">☠︎︎</span> <span class="example">Snakes molt their skin.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">taunt</span> ☜ <span class="esp">provocar, burlarse de</span><br>
+      = It's not only to laugh about someone, it involves doing it probably with a gesture in order to anger, hurt, or provoke someone.<br>
+      <span class="skull">☠︎︎</span> <span class="example">He was taunting the dog through the fence.</span> <span class="esp">Estaba provocando al perro a través de la cerca.</span> <span class="skull">☠︎︎</span> <span class="example">They began taunting her about her weight.</span> <span class="skull">☠︎︎</span> <span class="example">Angered by his classmates' taunting, Jake suddenly threw a book across the room.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">gloat</span> ☜ <span class="esp">regodearse, jactarse, vanagloriarse</span><br>
+      = to brag, often in a mean or rude way. Especially when you take satisfaction in another's failure.<br>
+      <span class="skull">☠︎︎</span> <span class="example">Miller was gloating over his victory against Lawson.</span> <span class="skull">☠︎︎</span> <span class="example">I don't mean to gloat, but I always win first place.</span> <span class="skull">☠︎︎</span> <span class="example">If he wins the match, he'll gloat about/over it for weeks.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">rub one's nose in something</span> ☜ <span class="esp">restregar en la cara a alguien</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">Yes I won! I'm going to rub your nose in it.</span> <span class="skull">☠︎︎</span> <span class="example">She got the promotion and keeps rubbing everyone's noses in it.</span> <span class="skull">☠︎︎</span> <span class="example">Susan failed her exam, so just to rub her nose in it, I put my certificate up on the wall.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">grueling</span> <span class="usage">(used relatively often)</span> ☜ <span class="esp">agotador</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">Studying for hours every day made finals a grueling experience.</span> <span class="skull">☠︎︎</span> <span class="example">A grueling task.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">timeline</span> ☜ <span class="esp">cronograma</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">There was a timeline of school activities for the quarter on the wall in the teacher's room.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">roster</span> /ˈrɑːstər/ ☜ <span class="esp">lista</span><br>
+      = The list of players that will be in the game: who will play which position, the batting order (for baseball) etc.<br>
+      <span class="skull">☠︎︎</span> <span class="example">I don’t see my name on the roster. I guess I didn’t <u>make the team</u>.</span> <span class="esp">No veo mi nombre en la lista. Como que no me seleccionaron para el equipo.</span> <span class="skull">☠︎︎</span> <span class="example">There are 25 people on the roster.</span> <span class="skull">☠︎︎</span> <span class="example">My son plays baseball. He is on the roster.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">midterm (exam)</span> ☜ <span class="esp">(examen) parcial</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">I'm in trouble with the midterm exam.</span> <span class="skull">☠︎︎</span> <span class="example">I bombed my history midterm.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">pull out</span> ☜ <span class="esp">sacar; salir</span><br>
+      = To leave or retreat/back out.<br>
+      <span class="skull">☠︎︎</span> <span class="example">I had to pull out of the race because of an injury.</span> <span class="skull">☠︎︎</span> <span class="example">Troops pulled out of the area.</span><br><br>
+      = To remove or extract<br>
+      <span class="skull">☠︎︎</span> <span class="example">The dentist pulled out the infected tooth.</span><br><br>
+      = To move off a parking space<br>
+      <span class="skull">☠︎︎</span> <span class="example">Remember to check your mirror and signal before you pull out.</span><br><br>
+      = For a guy to take his privates out of a girl during intercourse to prevent pregnancy.`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">hard pass</span> ☜ <span class="esp">deje así más bien / no quiero / ni loco</span><br>
+      = to firmly refuse, indicating that you are certain you don't want to do something and won't change your mind.<br><br>
+      - sth is a hard pass (for you)<br>
+      - take a hard pass (on sth)<br>
+      - give sth/s.o. a hard pass<br><br>
+      <span class="skull">☠︎︎</span> <span class="example">I asked her out for dinner last night, but she gave me a hard pass.</span> <span class="skull">☠︎︎</span> <span class="example">—Wanna come with me to this lecture? —Hard pass.</span> <span class="skull">☠︎︎</span> <span class="example">If my ex is going to be at this party, then I'll take a hard pass.</span> <span class="skull">☠︎︎</span> <span class="example">I'm allergic to seafood, so any sushi is a hard pass for me.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">arcade venue</span> ☜ <span class="esp">salón recreativo</span><br>`,
+      englishImages: [
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgTwpjS1MJg_Z6QYtVEdzTFQtRMwcZx50Vqj6Zoid9FpOZC_1ROROy6RJn&s=10',
+      ],
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">have a quarrel, have a falling out with s.o.</span> ☜ <span class="esp">tener un disgusto con alguien</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">I had a falling out/quarrel with my brother over something silly.</span> <span class="skull">☠︎︎</span> <span class="example">They didn't speak for weeks after the quarrel.</span> <span class="esp">Se pasaron semanas sin hablarse después del disgusto.</span><br><br>
+      <span class="baal">𖤐︎</span> "Disgusto" used as a feeling, use "upset / shock / have a bad time"<br>
+      <span class="skull">☠︎︎</span> <span class="example">I was really upset when I found out.</span> <span class="esp">Me llevé un buen disgusto cuando me enteré.</span> <span class="skull">☠︎︎</span> <span class="example">What a shock the poor thing got!</span> <span class="esp">Qué disgusto se llevó la pobre!</span> <span class="skull">☠︎︎</span> <span class="example">We had a terrible time with the accident.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: `<span class="title">smooth things over, iron out differences, mend fences</span> ☜ <span class="esp">limar asperezas</span><br>
+      <span class="skull">☠︎︎</span> <span class="example">She tried to smooth things over with a kind remark.</span> <span class="esp">Intentó limar asperezas con un comentario agradable.</span> <span class="skull">☠︎︎</span> <span class="example">After the falling out, she wanted to mend fences with her former partner.</span> <span class="esp">Tras el disgusto, quiso limar asperezas con su antigua socia.</span> <span class="skull">☠︎︎</span> <span class="example">The candidate traveled north to mend fences with voters.</span> <span class="esp">El candidato viajó al norte para limar asperezas con los votantes.</span>`,
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: ``,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: ``,
+      englishImages: [
+      'h',
+      'h'
+      ],
+      englishLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      russian: `уд<span class="stress">е</span>лывать (разг. / сленг) <span class="esp">ganarle a alguien, barrer a alguien, humillar; hacer mierda algo (dañar, embarrar)</span><br>
+      Apparently, in the latter sense, it's largely used with clothes.<br>
+      <span class="star">☆</span> Эта девочка уделывает меня по всем пунктам. <span class="esp">Esa pelada me está ganando en todo.</span> <span class="star">☦</span> Ты меня уделываешь по силе / по росту / в Фифу. <span class="esp">Ud. me gana en fuerza/estatura/el FIFA.</span> <span class="star">☆</span> Где ты так рубашку уделал? <span class="esp">Cómo fue que ud. se ensució la camisa así de feo?</span>`,
+      inflection: `<span class="aspect">несов:</span> уд<span class="stress">е</span>лывать <span class="aspect">сов:</span> уд<span class="stress">е</span>лать`,
+      russianLinks: [
+      { char: 'уделывать', url: 'https://ru.wiktionary.org/wiki/%D1%83%D0%B4%D0%B5%D0%BB%D1%8B%D0%B2%D0%B0%D1%82%D1%8C' },
+      ],
+    },
+    {
+      chinese: `也不<br>
+      <span class="esp">tampoco</span><br><br>
+      <span class="circle-word">囍</span> 我妈妈他也不明白 <span class="pinyin">wǒ māmā tā yěbù míngbai</span> <span class="esp">Mi mamá—ella tampoco entiende.</span>`,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: ``,
+      englishImages: [
+      'h',
+      'h'
+      ],
+      englishLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      russian: ``,
+      inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
+      russianImages: [
+      'h',
+      'h'
+      ],
+      russianLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+    },
+    {
+      chinese: `那么多 (colloquial)<br>
+      <span class="esp">tantos, tanto, un montón</span><br><br>
+      <span class="circle-word">囍</span> 有那么多人 <span class="esp">Hay un montón de gente.</span> <span class="circle-word">囍</span> 今天作业那么多, 我写不完了 <span class="pinyin">jīntiān zuòyè nàmeduō, wǒ xiě bù wán le/span> <span class="esp">Hoy tengo un montón de tarea — no voy a alcanzar a terminarla.</span> <span class="circle-word">囍</span> 那么多钱? <span class="or">or</span> 那么多钱! <span class="pinyin">nàmeduō qián</span> <span class="esp">Tanta plata? / Qué montón de plata!</span> <span class="circle-word">囍</span> 他怎么知道那么多? <span class="esp">Cómo es que sabe tanto?</span>`,
+      handwritten: ``,
+      traditional: ``,
+      strokeOrderImages: [
+      'h',
+      'h'
+      ],
+      links: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      english: ``,
+      englishImages: [
+      'h',
+      'h'
+      ],
+      englishLinks: [
+      { char: ' ', url: 'h' },
+      { char: ' ', url: 'h' },
+      ],
+      russian: ``,
       inflection: `<span class="aspect">несов:</span> X <span class="aspect">сов:</span> X`,
       russianImages: [
       'h',
